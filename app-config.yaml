@@ -1,0 +1,13 @@
+application:
+  name: SKILL.SCH
+  version: 1.0
+
+environment:
+  name: Development
+
+database:
+  server: sql01
+  port: 1433
+
+logging:
+  level: Information
